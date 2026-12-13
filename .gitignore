@@ -1,0 +1,4 @@
+.streamlit/secrets.toml
+hotel_demo.db
+.venv/
+__pycache__/
